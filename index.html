@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mamacita Made | Handcrafted Epoxy Art by Angie</title>
+  <title>Mamacita Made | Handcrafted Epoxy Art & Heirlooms by Angie</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
@@ -34,7 +34,7 @@
 
   <!-- Top Announcement Bar -->
   <div class="bg-brandCharcoal text-white text-xs tracking-widest uppercase py-2.5 px-4 text-center font-medium border-b border-brandGold/30">
-    ✨ One-of-a-Kind Resin Art • Custom Deer Skulls, Memorial Keepsakes & Bowls • Handcrafted by Angie ✨
+    ✨ One-of-a-Kind Resin Art • Memorial Heirlooms • Custom Tables & Skulls • Handcrafted by Angie ✨
   </div>
 
   <!-- Navigation -->
@@ -44,11 +44,12 @@
         <img src="assets/logo.png" alt="Mamacita Made Logo" class="h-12 w-auto object-contain">
       </a>
       
-      <nav class="hidden md:flex items-center space-x-8 text-xs font-semibold tracking-widest uppercase text-stone-700">
-        <a href="#gallery" class="hover:text-brandPink transition-colors">Angie's Gallery</a>
+      <nav class="hidden lg:flex items-center space-x-7 text-xs font-semibold tracking-widest uppercase text-stone-700">
+        <a href="#gallery" class="hover:text-brandPink transition-colors">Collection</a>
+        <a href="#inspo" class="hover:text-brandPink transition-colors">Inspo Lookbook</a>
         <a href="#story" class="hover:text-brandPink transition-colors">Her Story</a>
+        <a href="#shopify-sync" class="hover:text-brandPink transition-colors">Shopify Mobile Sync</a>
         <a href="#commissions" class="hover:text-brandPink transition-colors">Custom Orders</a>
-        <a href="#easy-cms" class="hover:text-brandPink transition-colors">How Inventory Works</a>
       </nav>
 
       <div class="flex items-center gap-4">
@@ -68,84 +69,87 @@
         </div>
         
         <p class="text-xs md:text-sm uppercase tracking-[0.25em] font-semibold text-brandGold mb-3">
-          Original Epoxy Resin • Organic Woodwork • Handcrafted in Texas
+          Original Epoxy Resin • Organic Woodwork • Memorial Keepsakes
         </p>
         <h1 class="text-4xl md:text-6xl font-serif font-bold text-stone-900 tracking-tight leading-tight mb-6">
           Every piece has a heartbeat.<br>
           <span class="italic font-normal text-brandPink">None of them are repeatable.</span>
         </h1>
         <p class="text-base md:text-lg text-stone-600 font-normal leading-relaxed mb-8 max-w-2xl mx-auto">
-          Welcome to the workshop of <strong>Angie</strong>. Poured with resilient hands, Mexican soul, and vibrant jewel-tone resins. From illuminated deer skull shrines and stained-glass nature art to heartfelt memorial keepsakes.
+          Welcome to the creative world of <strong>Angie</strong>. Poured with resilient hands, Mexican soul, and vibrant jewel-tone resins. From illuminated deer skull shrines and cremation keepsakes to custom epoxy counters and botanical hair accessories.
         </p>
 
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
           <a href="#gallery" class="w-full sm:w-auto px-8 py-3.5 rounded-full text-sm font-bold uppercase tracking-wider bg-stone-900 text-white hover:bg-stone-800 transition shadow-lg">
-            View Angie's Creations
+            Explore Angie's Creations
           </a>
           <a href="#commissions" class="w-full sm:w-auto px-8 py-3.5 rounded-full text-sm font-bold uppercase tracking-wider border-2 border-brandPink text-brandPink hover:bg-brandPink hover:text-white transition">
-            Request a Custom Piece
+            Commission a Custom Piece
           </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Product Gallery with Real Angie Products -->
+  <!-- Product Gallery with Filter Tabs -->
   <section id="gallery" class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-8">
         <div>
-          <span class="text-xs uppercase tracking-widest font-bold text-brandPink">Handcrafted Originals</span>
-          <h2 class="text-3xl md:text-4xl font-serif font-bold text-stone-900 mt-1">Featured Works by Angie</h2>
+          <span class="text-xs uppercase tracking-widest font-bold text-brandPink">Boutique Catalog & Inspo</span>
+          <h2 class="text-3xl md:text-4xl font-serif font-bold text-stone-900 mt-1">Handcrafted Pieces & Categories</h2>
         </div>
         <p class="text-sm text-stone-500 max-w-md mt-2 md:mt-0">
-          Each item is meticulously cast, cured, and finished by hand. Custom orders and personalized memorial pieces available upon request.
+          Showing Angie's original sold and available works, plus inspiring product lines ready for custom commission.
         </p>
       </div>
 
-      <!-- Category Filter Buttons -->
-      <div class="flex flex-wrap items-center gap-2 mb-10 pb-4 border-b border-stone-200">
-        <button onclick="filterCategory('all')" class="cat-btn active px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-stone-900 text-white transition">All Creations</button>
-        <button onclick="filterCategory('skulls')" class="cat-btn px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Deer Skulls & Wall Art</button>
-        <button onclick="filterCategory('memorials')" class="cat-btn px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Memorial Keepsakes</button>
-        <button onclick="filterCategory('sculptures')" class="cat-btn px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Nature Sculptures</button>
-        <button onclick="filterCategory('dishes')" class="cat-btn px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Bowls & Trays</button>
+      <!-- Category Filter Buttons (Scrollable on Mobile) -->
+      <div class="overflow-x-auto pb-4 mb-10 border-b border-stone-200">
+        <div class="flex items-center gap-2 min-w-max">
+          <button onclick="filterCategory('all')" class="cat-btn active px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-stone-900 text-white transition">All Creations</button>
+          <button onclick="filterCategory('skulls')" class="cat-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Deer Skulls & Wall Art</button>
+          <button onclick="filterCategory('memorials')" class="cat-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Memorial & Cremation Heirlooms</button>
+          <button onclick="filterCategory('counters')" class="cat-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Counters & River Tables</button>
+          <button onclick="filterCategory('dishes')" class="cat-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Bowls, Trays & Vases</button>
+          <button onclick="filterCategory('jewelry')" class="cat-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Jewelry & Pendants</button>
+          <button onclick="filterCategory('hair')" class="cat-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Hair Accessories & Clips</button>
+          <button onclick="filterCategory('trinkets')" class="cat-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Trinket Dishes & Cones</button>
+          <button onclick="filterCategory('kids')" class="cat-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Kids & Nursery Keepsakes</button>
+        </div>
       </div>
 
       <!-- Products Grid -->
       <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
         
-        <!-- Product 1: Deer Skull Altar (Sold $400) -->
+        <!-- 1. Deer Skull Altar ($400 - Angie Original) -->
         <div class="product-card group bg-stone-50 rounded-2xl overflow-hidden border border-stone-200 hover:shadow-xl transition-all duration-300" data-category="skulls">
           <div class="relative aspect-[3/4] overflow-hidden bg-stone-100 flex items-center justify-center">
             <img src="assets/products/skull-altar.jpg" alt="Spirit of the Woods Deer Skull Altar" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-            <span class="absolute top-3 left-3 bg-stone-900 text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full shadow">Sold • Custom Reorder Open</span>
+            <span class="absolute top-3 left-3 bg-stone-900 text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full shadow">Sold ($400) • Custom Reorder Open</span>
           </div>
           <div class="p-6">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-brandGold">Wall Altar Sculpture</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brandGold">Angie's Signature Art</span>
             <h3 class="text-xl font-serif font-bold text-stone-900 mt-1 mb-2">The 'Spirit of the Woods' Deer Skull & Candle Shrine</h3>
             <p class="text-xs text-stone-600 mb-4 leading-relaxed">Genuine buck skull mounted to hand-stained hardwood panel with smoke-swirl epoxy resin, natural woven branches, and built-in tea-light alcove.</p>
             <div class="flex items-center justify-between pt-3 border-t border-stone-200/60">
-              <div>
-                <span class="text-lg font-bold text-stone-900">$400</span>
-                <span class="text-[10px] block text-stone-500 uppercase">Sold Original</span>
-              </div>
-              <button onclick="openInquiryModal('Spirit of the Woods Skull Shrine (Custom Commission)', '$400')" class="px-4 py-2 bg-stone-900 text-white text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-brandPink transition">Order Similar</button>
+              <span class="text-lg font-bold text-stone-900">$400</span>
+              <button onclick="openInquiryModal('Spirit of the Woods Skull Shrine (Custom Order)', '$400')" class="px-4 py-2 bg-stone-900 text-white text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-brandPink transition">Order Similar</button>
             </div>
           </div>
         </div>
 
-        <!-- Product 2: Memorial Heart -->
+        <!-- 2. Memorial Double Heart (Angie Original) -->
         <div class="product-card group bg-stone-50 rounded-2xl overflow-hidden border border-stone-200 hover:shadow-xl transition-all duration-300" data-category="memorials">
           <div class="relative aspect-[3/4] overflow-hidden bg-stone-100 flex items-center justify-center">
             <img src="assets/products/memorial-heart.jpg" alt="Monarch Butterfly Memorial Heart" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
             <span class="absolute top-3 left-3 bg-brandPink text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full shadow">Original Available</span>
           </div>
           <div class="p-6">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-brandGold">Memorial & Keepsake Tribute</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brandGold">Memorial & Cremation Tribute</span>
             <h3 class="text-xl font-serif font-bold text-stone-900 mt-1 mb-2">'In Loving Memory' Monarch & Floral Double Heart</h3>
-            <p class="text-xs text-stone-600 mb-4 leading-relaxed">Free-standing double-heart memorial cast in glass-like black resin with dried autumn florals, encasing a suspended monarch butterfly on a delicate silver chain.</p>
+            <p class="text-xs text-stone-600 mb-4 leading-relaxed">Free-standing double-heart memorial cast in glass-like black resin with dried autumn florals, encasing a suspended monarch butterfly on a delicate silver chain. Can be personalized with cremation ashes.</p>
             <div class="flex items-center justify-between pt-3 border-t border-stone-200/60">
               <span class="text-lg font-bold text-stone-900">$175</span>
               <button onclick="openInquiryModal('In Loving Memory Monarch Double Heart', '$175')" class="px-4 py-2 bg-brandPink text-white text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-brandPinkHover transition">Inquire / Claim</button>
@@ -153,8 +157,8 @@
           </div>
         </div>
 
-        <!-- Product 3: Hummingbird on Branch -->
-        <div class="product-card group bg-stone-50 rounded-2xl overflow-hidden border border-stone-200 hover:shadow-xl transition-all duration-300" data-category="sculptures">
+        <!-- 3. Hummingbird (Angie Original) -->
+        <div class="product-card group bg-stone-50 rounded-2xl overflow-hidden border border-stone-200 hover:shadow-xl transition-all duration-300" data-category="skulls">
           <div class="relative aspect-[3/4] overflow-hidden bg-stone-100 flex items-center justify-center">
             <img src="assets/products/hummingbird.jpg" alt="Vibrant Hummingbird Sculpture" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
             <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full shadow">Available</span>
@@ -170,7 +174,7 @@
           </div>
         </div>
 
-        <!-- Product 4: Violet Lotus Bowl -->
+        <!-- 4. Violet Bloom Dish (Angie Original) -->
         <div class="product-card group bg-stone-50 rounded-2xl overflow-hidden border border-stone-200 hover:shadow-xl transition-all duration-300" data-category="dishes">
           <div class="relative aspect-square overflow-hidden bg-stone-100 flex items-center justify-center">
             <img src="assets/products/violet-bowl.jpg" alt="Violet & Magenta Floral Resin Bowl" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
@@ -187,7 +191,7 @@
           </div>
         </div>
 
-        <!-- Product 5: Ocean Swirl Centerpiece -->
+        <!-- 5. Ocean Swirl Centerpiece (Angie Original) -->
         <div class="product-card group bg-stone-50 rounded-2xl overflow-hidden border border-stone-200 hover:shadow-xl transition-all duration-300" data-category="dishes">
           <div class="relative aspect-square overflow-hidden bg-stone-100 flex items-center justify-center">
             <img src="assets/products/ocean-tray.jpg" alt="Turquoise Ocean Swirl Platter" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
@@ -195,7 +199,7 @@
           </div>
           <div class="p-6">
             <span class="text-[11px] font-bold uppercase tracking-wider text-brandGold">Serving Platter & Centerpiece</span>
-            <h3 class="text-xl font-serif font-bold text-stone-900 mt-1 mb-2">Caribbean Tide Swirl Platter & Bowl</h3>
+            <h3 class="text-xl font-serif font-bold text-stone-900 mt-1 mb-2">Caribbean Tide Swirl Platter & Vintage Bowl</h3>
             <p class="text-xs text-stone-600 mb-4 leading-relaxed">Translucent aqua blue and deep navy swirls with crushed mica sparkles in a fluted round tray, crowned with an elegant vintage scalloped crystal dip dish.</p>
             <div class="flex items-center justify-between pt-3 border-t border-stone-200/60">
               <span class="text-lg font-bold text-stone-900">$125</span>
@@ -204,18 +208,159 @@
           </div>
         </div>
 
+        <!-- 6. Counters & River Tables (Inspo / Custom) -->
+        <div class="product-card group bg-stone-50 rounded-2xl overflow-hidden border border-stone-200 hover:shadow-xl transition-all duration-300" data-category="counters">
+          <div class="relative aspect-square overflow-hidden bg-stone-200">
+            <img src="https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=800&q=80" alt="Resin Countertop & River Table" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute top-3 left-3 bg-brandGold text-stone-950 text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full shadow">Bespoke Commission</span>
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brandGold">Countertops & Bar Slabs</span>
+            <h3 class="text-xl font-serif font-bold text-stone-900 mt-1 mb-2">Live-Edge Epoxy Kitchen Island & Bar Tops</h3>
+            <p class="text-xs text-stone-600 mb-4 leading-relaxed">Custom thick-pour epoxy river counters, coffee table slabs, and bathroom vanities embedded with turquoise stone, metallic ribbons, and durable heat-resistant finish.</p>
+            <div class="flex items-center justify-between pt-3 border-t border-stone-200/60">
+              <span class="text-lg font-bold text-stone-900">From $950</span>
+              <button onclick="openInquiryModal('Custom Epoxy Counter / River Table Commission', 'Custom Quote')" class="px-4 py-2 bg-brandPink text-white text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-brandPinkHover transition">Get Quote</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Botanical Resin Vases (Inspo / Custom) -->
+        <div class="product-card group bg-stone-50 rounded-2xl overflow-hidden border border-stone-200 hover:shadow-xl transition-all duration-300" data-category="dishes">
+          <div class="relative aspect-square overflow-hidden bg-stone-200">
+            <img src="https://images.unsplash.com/photo-1581783342308-f792dbdd27c5?auto=format&fit=crop&w=800&q=80" alt="Resin & Wood Vase" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute top-3 left-3 bg-brandPink text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full shadow">Coming Soon / Order</span>
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brandGold">Home Accents</span>
+            <h3 class="text-xl font-serif font-bold text-stone-900 mt-1 mb-2">Live-Edge Burl & Resin Flower Vases</h3>
+            <p class="text-xs text-stone-600 mb-4 leading-relaxed">Solid wood burl split with translucent amber and emerald resin rivers, bored with glass test-tube inserts for fresh botanicals and wild poppies.</p>
+            <div class="flex items-center justify-between pt-3 border-t border-stone-200/60">
+              <span class="text-lg font-bold text-stone-900">$85 - $140</span>
+              <button onclick="openInquiryModal('Burl & Resin Flower Vase', '$85-$140')" class="px-4 py-2 bg-brandPink text-white text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-brandPinkHover transition">Inquire</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Artisan Jewelry & Cremation Pendants (Inspo / Custom) -->
+        <div class="product-card group bg-stone-50 rounded-2xl overflow-hidden border border-stone-200 hover:shadow-xl transition-all duration-300" data-category="jewelry">
+          <div class="relative aspect-square overflow-hidden bg-stone-200">
+            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80" alt="Resin Jewelry and Memorial Pendants" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute top-3 left-3 bg-brandGold text-stone-950 text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full shadow">Custom Wearable Art</span>
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brandGold">Wearable Heirlooms</span>
+            <h3 class="text-xl font-serif font-bold text-stone-900 mt-1 mb-2">Cremation Ash & Dried Floral Pendants</h3>
+            <p class="text-xs text-stone-600 mb-4 leading-relaxed">14k gold-filled and sterling silver bezels filled with crystal epoxy, memorial cremation ashes, bridal roses, and glowing Mexican fire opal flakes.</p>
+            <div class="flex items-center justify-between pt-3 border-t border-stone-200/60">
+              <span class="text-lg font-bold text-stone-900">$65 - $110</span>
+              <button onclick="openInquiryModal('Memorial Cremation Pendant', '$65-$110')" class="px-4 py-2 bg-brandPink text-white text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-brandPinkHover transition">Order Custom</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. Hair Accessories & Barrettes (Inspo / Custom) -->
+        <div class="product-card group bg-stone-50 rounded-2xl overflow-hidden border border-stone-200 hover:shadow-xl transition-all duration-300" data-category="hair">
+          <div class="relative aspect-square overflow-hidden bg-stone-200">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="Resin Hair Accessories" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute top-3 left-3 bg-brandPink text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full shadow">Handcrafted Set</span>
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brandGold">Hair Adornments</span>
+            <h3 class="text-xl font-serif font-bold text-stone-900 mt-1 mb-2">Wildflower & Gold Foil Resin Hair Clips</h3>
+            <p class="text-xs text-stone-600 mb-4 leading-relaxed">Alligator clips and French barrettes embedded with tiny pressed marigolds, forget-me-nots, and crushed 24k gold leaf. Sold in matching pairs.</p>
+            <div class="flex items-center justify-between pt-3 border-t border-stone-200/60">
+              <span class="text-lg font-bold text-stone-900">$32 (Set of 2)</span>
+              <button onclick="openInquiryModal('Wildflower Resin Hair Clip Set', '$32')" class="px-4 py-2 bg-brandPink text-white text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-brandPinkHover transition">Inquire</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. Trinket Dishes & Ring Cones (Inspo / Custom) -->
+        <div class="product-card group bg-stone-50 rounded-2xl overflow-hidden border border-stone-200 hover:shadow-xl transition-all duration-300" data-category="trinkets">
+          <div class="relative aspect-square overflow-hidden bg-stone-200">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" alt="Resin Trinket Dish & Ring Cone" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full shadow">Gift Favorite</span>
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brandGold">Vanity & Dresser Decor</span>
+            <h3 class="text-xl font-serif font-bold text-stone-900 mt-1 mb-2">Geode Agate Ring Dishes & Ring Cones</h3>
+            <p class="text-xs text-stone-600 mb-4 leading-relaxed">Mini scalloped jewelry trays and faceted pyramid ring holders poured with crushed glass borders, iridescent pearl pigments, and gold leaf trim.</p>
+            <div class="flex items-center justify-between pt-3 border-t border-stone-200/60">
+              <span class="text-lg font-bold text-stone-900">$28 - $45</span>
+              <button onclick="openInquiryModal('Geode Ring Dish & Cone', '$28-$45')" class="px-4 py-2 bg-brandPink text-white text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-brandPinkHover transition">Inquire</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 11. Kids & Nursery Keepsakes (Inspo / Custom) -->
+        <div class="product-card group bg-stone-50 rounded-2xl overflow-hidden border border-stone-200 hover:shadow-xl transition-all duration-300" data-category="kids">
+          <div class="relative aspect-square overflow-hidden bg-stone-200">
+            <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80" alt="Kids Nursery Resin Keepsake" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute top-3 left-3 bg-brandPink text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full shadow">Keepsake Treasure</span>
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brandGold">Nursery & Milestones</span>
+            <h3 class="text-xl font-serif font-bold text-stone-900 mt-1 mb-2">Baby First Curl & Hospital Band Keepsake Block</h3>
+            <p class="text-xs text-stone-600 mb-4 leading-relaxed">Preserve baby's hospital birth band, first haircut lock, or ultrasound photo encased in an optical crystal-clear epoxy arch with warm LED nightlight wood base.</p>
+            <div class="flex items-center justify-between pt-3 border-t border-stone-200/60">
+              <span class="text-lg font-bold text-stone-900">$75 - $125</span>
+              <button onclick="openInquiryModal('Baby Milestone Keepsake Block', '$75-$125')" class="px-4 py-2 bg-brandPink text-white text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-brandPinkHover transition">Order Custom</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Angie's Inspiration Lookbook Grid -->
+  <section id="inspo" class="py-20 bg-stone-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs uppercase tracking-widest font-bold text-brandPink">Ideas For Angie's Next Studio Batch</span>
+        <h2 class="text-3xl md:text-5xl font-serif font-bold mt-2 mb-4">The Mamacita Made Lookbook</h2>
+        <p class="text-stone-400 text-sm md:text-base leading-relaxed">
+          High-margin, meaningful, and fun resin product lines Angie can cast right in her shop:
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-stone-800/80 p-6 rounded-2xl border border-stone-700">
+          <div class="h-10 w-10 rounded-xl bg-brandPink/20 text-brandPink flex items-center justify-center font-bold text-lg mb-4">🕊️</div>
+          <h4 class="font-serif font-bold text-xl text-white mb-2">Sacred Memorials</h4>
+          <p class="text-xs text-stone-400 leading-relaxed">Cremation ash pyramids, pet fur memory stones, funeral rose preservation, and keepsake double-hearts.</p>
+        </div>
+
+        <div class="bg-stone-800/80 p-6 rounded-2xl border border-stone-700">
+          <div class="h-10 w-10 rounded-xl bg-brandGold/20 text-brandGold flex items-center justify-center font-bold text-lg mb-4">🪵</div>
+          <h4 class="font-serif font-bold text-xl text-white mb-2">Counters & River Tables</h4>
+          <p class="text-xs text-stone-400 leading-relaxed">Custom bar tops, bathroom live-edge vanities, coffee tables, and kitchen island statement slabs ($1,000+).</p>
+        </div>
+
+        <div class="bg-stone-800/80 p-6 rounded-2xl border border-stone-700">
+          <div class="h-10 w-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-lg mb-4">✨</div>
+          <h4 class="font-serif font-bold text-xl text-white mb-2">Jewelry & Trinkets</h4>
+          <p class="text-xs text-stone-400 leading-relaxed">Memorial pendants, Mexican amber teardrop earrings, geode ring dishes, and French hair clip sets.</p>
+        </div>
+
+        <div class="bg-stone-800/80 p-6 rounded-2xl border border-stone-700">
+          <div class="h-10 w-10 rounded-xl bg-pink-500/20 text-pink-400 flex items-center justify-center font-bold text-lg mb-4">👶</div>
+          <h4 class="font-serif font-bold text-xl text-white mb-2">Kids & Family Keepsakes</h4>
+          <p class="text-xs text-stone-400 leading-relaxed">Newborn hospital band blocks, illuminated nightlights, preschool art paperweights, and custom letter bookends.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Angie's Story Section -->
-  <section id="story" class="py-20 bg-stone-900 text-white relative overflow-hidden">
+  <section id="story" class="py-20 bg-stone-950 text-white relative overflow-hidden border-t border-stone-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         
         <div class="lg:col-span-5 relative">
           <div class="relative mx-auto max-w-md rounded-2xl overflow-hidden border-2 border-brandGold/40 shadow-2xl">
-            <img src="assets/products/skull-altar.jpg" alt="Angie's handcrafted work" class="w-full h-[460px] object-cover">
+            <img src="assets/products/skull-altar.jpg" alt="Angie's deer skull wall shrine" class="w-full h-[480px] object-cover">
             <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex items-end p-8">
               <div>
                 <span class="text-xs font-bold uppercase tracking-widest text-brandGold">The Heart Behind the Art</span>
@@ -263,15 +408,36 @@
     </div>
   </section>
 
-  <!-- Interactive Demo: How Angie Adds Her Products -->
-  <section id="easy-cms" class="py-20 bg-brandCream border-t border-b border-stone-200">
+  <!-- Shopify Mobile Sync Architecture -->
+  <section id="shopify-sync" class="py-20 bg-brandCream border-t border-b border-stone-200">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-10">
-        <span class="text-xs uppercase tracking-widest font-bold text-brandPink">Zero Coding • 100% Grandma Friendly</span>
-        <h2 class="text-3xl md:text-4xl font-serif font-bold text-stone-900 mt-1">How Angie Updates Her Shop in 30 Seconds</h2>
+        <span class="text-xs uppercase tracking-widest font-bold text-brandPink">Seamless Mobile Workflow</span>
+        <h2 class="text-3xl md:text-4xl font-serif font-bold text-stone-900 mt-1">Linking This Page To Shopify</h2>
         <p class="text-sm text-stone-600 mt-3 max-w-2xl mx-auto">
-          She doesn't need to touch WordPress, Shopify, or any confusing software. She just opens a simple spreadsheet or form on her phone!
+          Yes! We can connect this exact website directly to <strong>Shopify</strong> (or Shopify Starter / Buy Button SDK) so Angie gets the simplest workflow imaginable:
         </p>
+      </div>
+
+      <!-- 3-Step Flow Diagram -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-200 text-center">
+          <div class="h-12 w-12 rounded-full bg-brandPink/10 text-brandPink flex items-center justify-center font-bold text-xl mx-auto mb-4">1</div>
+          <h4 class="font-bold text-sm text-stone-900 mb-2">Snap Photo On Phone</h4>
+          <p class="text-xs text-stone-500 leading-relaxed">Angie finishes a skull, vase, or dish, takes a photo with her iPhone inside the Shopify app, and types the price.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-200 text-center">
+          <div class="h-12 w-12 rounded-full bg-brandGold/10 text-brandGold flex items-center justify-center font-bold text-xl mx-auto mb-4">2</div>
+          <h4 class="font-bold text-sm text-stone-900 mb-2">Instant Automatic Sync</h4>
+          <p class="text-xs text-stone-500 leading-relaxed">Via Shopify's Buy Button SDK, the item immediately pops onto <strong>MamacitaMade.com</strong> without touching any website code.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-200 text-center">
+          <div class="h-12 w-12 rounded-full bg-emerald-500/10 text-emerald-600 flex items-center justify-center font-bold text-xl mx-auto mb-4">3</div>
+          <h4 class="font-bold text-sm text-stone-900 mb-2">1-Click Checkout</h4>
+          <p class="text-xs text-stone-500 leading-relaxed">Buyers click "Buy Now" using Apple Pay, Credit Card, or Shop Pay. Shopify handles the tax, receipt, and shipping label!</p>
+        </div>
       </div>
 
       <!-- Live Interactive Demo Card -->
@@ -281,26 +447,30 @@
             <span class="h-3 w-3 rounded-full bg-emerald-500 animate-pulse"></span>
             <span class="text-xs font-bold uppercase tracking-wider text-stone-700">Live Inventory Simulator (Try it!)</span>
           </div>
-          <span class="text-xs text-stone-400">Simulating: Google Sheet / Mobile Form Sync</span>
+          <span class="text-xs text-stone-400">Simulating: Shopify Phone App Sync</span>
         </div>
 
         <form id="demo-add-form" onsubmit="handleDemoAddProduct(event)" class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6">
           <div>
             <label class="block text-[11px] font-bold uppercase tracking-wider text-stone-600 mb-1">Product Title</label>
-            <input id="demo-title" type="text" placeholder="e.g. Copper Rosewood Skull" required class="w-full px-3 py-2 text-xs rounded-lg border border-stone-300 focus:outline-none focus:border-brandPink">
+            <input id="demo-title" type="text" placeholder="e.g. Amber Teardrop Earrings" required class="w-full px-3 py-2 text-xs rounded-lg border border-stone-300 focus:outline-none focus:border-brandPink">
           </div>
           <div>
             <label class="block text-[11px] font-bold uppercase tracking-wider text-stone-600 mb-1">Category</label>
             <select id="demo-cat" class="w-full px-3 py-2 text-xs rounded-lg border border-stone-300 focus:outline-none focus:border-brandPink">
-              <option value="skulls">Deer Skulls</option>
-              <option value="memorials">Memorial Keepsakes</option>
-              <option value="sculptures">Sculptures</option>
-              <option value="dishes">Bowls & Trays</option>
+              <option value="skulls">Deer Skulls & Wall Art</option>
+              <option value="memorials">Memorial Heirlooms</option>
+              <option value="counters">Counters & River Tables</option>
+              <option value="dishes">Bowls, Trays & Vases</option>
+              <option value="jewelry">Jewelry & Pendants</option>
+              <option value="hair">Hair Accessories</option>
+              <option value="trinkets">Trinket Dishes & Cones</option>
+              <option value="kids">Kids & Nursery Keepsakes</option>
             </select>
           </div>
           <div>
             <label class="block text-[11px] font-bold uppercase tracking-wider text-stone-600 mb-1">Price ($)</label>
-            <input id="demo-price" type="text" placeholder="$195" required class="w-full px-3 py-2 text-xs rounded-lg border border-stone-300 focus:outline-none focus:border-brandPink">
+            <input id="demo-price" type="text" placeholder="$65" required class="w-full px-3 py-2 text-xs rounded-lg border border-stone-300 focus:outline-none focus:border-brandPink">
           </div>
           <div class="flex items-end">
             <button type="submit" class="w-full py-2.5 px-4 bg-brandPink text-white font-bold text-xs uppercase tracking-wider rounded-lg hover:bg-brandPinkHover shadow transition">
@@ -323,7 +493,7 @@
         <span class="text-xs uppercase tracking-widest font-bold text-brandPink">Bespoke Orders</span>
         <h2 class="text-3xl md:text-5xl font-serif font-bold text-stone-900 mt-2">Commission Angie For A Custom Piece</h2>
         <p class="text-base text-stone-600 mt-3 max-w-xl mx-auto">
-          Have an idea for a memorial tribute with cremation ashes or bridal bouquet flowers? Looking for a custom deer skull or cheese board? Angie crafts made-to-order pieces.
+          Have an idea for a memorial tribute with cremation ashes or bridal bouquet flowers? Looking for a custom deer skull, kitchen island counter, or jewelry set? Let's build it together.
         </p>
       </div>
 
@@ -342,22 +512,25 @@
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div>
-              <label class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-2">Piece Type</label>
+              <label class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-2">Category of Custom Piece</label>
               <select class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-brandPink">
-                <option>Custom Deer Skull & Candle Shrine ($350 - $500)</option>
-                <option>Memorial Keepsake (Cremation Ashes / Pressed Florals) ($95 - $250)</option>
-                <option>Custom Serving Tray or Floral Bowl ($75 - $150)</option>
-                <option>Live-Edge Wood & Resin River Platter ($150 - $300)</option>
+                <option>Memorial Heirloom (Cremation Ashes / Pressed Florals)</option>
+                <option>Custom Deer Skull & Candle Shrine ($350 - $600)</option>
+                <option>Live-Edge River Table or Kitchen Island Counter</option>
+                <option>Jewelry Set or Cremation Pendant</option>
+                <option>Artisan Flower Bowl, Platter or Vase</option>
+                <option>Hair Accessories / Clips Collection</option>
+                <option>Kids Milestone / Nursery Keepsake</option>
                 <option>Other Custom Art Project</option>
               </select>
             </div>
             <div>
               <label class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-2">Target Budget</label>
               <select class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-brandPink">
-                <option>$100 - $200</option>
-                <option>$200 - $400</option>
-                <option>$400 - $700</option>
-                <option>$700+</option>
+                <option>$50 - $150 (Jewelry, Clips, Trinkets)</option>
+                <option>$150 - $350 (Memorial Hearts, Bowls, Vases)</option>
+                <option>$350 - $700 (Deer Skulls, Wall Altars, Small Tables)</option>
+                <option>$700 - $2,500+ (Full River Dining Tables & Countertops)</option>
               </select>
             </div>
           </div>
@@ -383,6 +556,7 @@
       <p class="text-xs text-stone-500 max-w-sm mx-auto mb-8">Handmade in Texas • In loving tribute to the Mamacita's spirit.</p>
       <div class="flex justify-center space-x-6 text-xs text-stone-400 mb-8">
         <a href="#gallery" class="hover:text-white">Shop</a>
+        <a href="#inspo" class="hover:text-white">Lookbook</a>
         <a href="#story" class="hover:text-white">Story</a>
         <a href="#commissions" class="hover:text-white">Custom Orders</a>
         <a href="https://instagram.com" target="_blank" class="hover:text-white">Instagram</a>
@@ -397,12 +571,12 @@
       <button onclick="closeInquiryModal()" class="absolute top-4 right-4 text-stone-400 hover:text-stone-700 text-lg font-bold">✕</button>
       <h3 class="text-xl font-serif font-bold text-stone-900 mb-1">Inquire About This Piece</h3>
       <p id="modal-piece-name" class="text-xs text-brandPink font-bold uppercase tracking-wider mb-4"></p>
-      <p class="text-xs text-stone-600 mb-4">Every piece is one of a kind. Drop your info and Angie will contact you directly to arrange purchase and secure delivery.</p>
+      <p class="text-xs text-stone-600 mb-4">Every piece is one of a kind. Drop your info and Angie will contact you directly to arrange purchase, customization, or shipping.</p>
       
       <form onsubmit="handleInquirySubmit(event)" class="space-y-3">
         <input type="text" placeholder="Your Name" required class="w-full px-3 py-2 text-xs border rounded-lg focus:outline-none focus:border-brandPink">
         <input type="email" placeholder="Your Email or Phone #" required class="w-full px-3 py-2 text-xs border rounded-lg focus:outline-none focus:border-brandPink">
-        <textarea rows="2" placeholder="Any questions or shipping address..." class="w-full px-3 py-2 text-xs border rounded-lg focus:outline-none focus:border-brandPink"></textarea>
+        <textarea rows="2" placeholder="Any questions or custom requests..." class="w-full px-3 py-2 text-xs border rounded-lg focus:outline-none focus:border-brandPink"></textarea>
         <button type="submit" class="w-full py-2.5 bg-brandPink text-white font-bold text-xs uppercase tracking-wider rounded-lg hover:bg-brandPinkHover transition">Submit Inquiry</button>
       </form>
     </div>
@@ -459,7 +633,7 @@
       newCard.setAttribute('data-category', cat);
       newCard.innerHTML = `
         <div class="relative aspect-square overflow-hidden bg-stone-200">
-          <img src="assets/products/ocean-tray.jpg" alt="${title}" class="w-full h-full object-cover">
+          <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80" alt="${title}" class="w-full h-full object-cover">
           <span class="absolute top-3 left-3 bg-brandPink text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full">New Arrival</span>
         </div>
         <div class="p-6">
